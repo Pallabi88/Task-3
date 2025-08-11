@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Quiz & Joke Hub</title>
+
+</head>
+<body>
+
+<header>
+  <button id="quizTab" class="active">Quiz</button>
+  <button id="jokeTab">Random Jokes</button>
+</header>
+
+<div id="quizSection" class="container">
+  <h1>JavaScript Quiz</h1>
+  <div id="progress">Question 1 of 40</div>
+  <h2 id="question">Loading...</h2>
+  <div id="options" class="options"></div>
+  <div class="buttons">
+    <button id="back-btn" class="btn red">Back</button>
+    <button id="next-btn" class="btn green">Next</button>
+    <button id="score-btn" class="btn blue">Show Score</button>
+  </div>
+  <div id="score" class="score"></div>
+</div>
+
+<div id="jokeSection" class="container" style="display:none;">
+  <h1>😂 Random Joke Generator</h1>
+  <div class="joke" id="jokeDisplay">Click the button to get a joke!</div>
+  <button id="jokeBtn" class="btn blue">Get Joke</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
